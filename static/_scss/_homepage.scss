@@ -79,8 +79,10 @@
       margin: 0;
       padding: 0;
       list-style: none;
+      display: flex;
 
       li {
+        flex: 1;
         margin: 0;
         padding: 0;
         position: relative;
@@ -91,7 +93,7 @@
           color: $white;
           text-align: center;
           text-decoration: none;
-          padding: 15px;
+          padding: 15px 0;
           line-height: 0.875;
           letter-spacing: 1px;
         }
@@ -133,17 +135,29 @@
         }
       }
     }
-    #nav-work {
-      top: 165px;
-      right: 35%;
+    #nav-2009 {
+      top: 150px;
+      left: calc(50% + 105px);
     }
-    #nav-about {
-      top: 275px;
-      left: 30%;
+    #nav-2010 {
+      top: 262px;
+      left: calc(50% - 300px);
     }
-    #nav-contact {
-      top: 410px;
-      right: 30%;
+    #nav-2011 {
+      top: 352px;
+      left: calc(50% + 95px);
+    }
+    #nav-2012 {
+      top: 432px;
+      left: calc(50% - 180px);
+    }
+    #nav-2013 {
+      top: 578px;
+      left: calc(50% + 205px);
+    }
+    #nav-2014 {
+      top: 712px;
+      left: calc(50% - 75px);
     }
   }
 }
